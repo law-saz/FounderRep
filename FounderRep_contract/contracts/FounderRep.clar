@@ -483,7 +483,7 @@
           title:        title,
           category:     category,
           detail:       detail,
-          submitted-at: block-height,
+          submitted-at: stacks-block-height,
           verified-by:  none,
           is-verified:  false,
           points:       u0
@@ -574,7 +574,7 @@
           venture-id:   venture-id,
           rating:       rating,
           comment:      comment,
-          submitted-at: block-height,
+          submitted-at: stacks-block-height,
           is-verified:  false
         }
       )
